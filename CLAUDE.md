@@ -21,4 +21,4 @@ Node per `.nvmrc`; `npm ci`, then the scripts in `package.json`. `CI` in `.githu
 - Last synced 2026-12-01 (upstream `089dfa3`). Upstream moves fast, so expect a large diff on the next sync.
 - The scheduled `CI` run on `main` has failed on every run since at least 2026-12-11. On 2026-12-13 three of twelve test shards failed; one failure is the acceptance test `tests/acceptance/setup/hermesAliasedTableSetup.test.ts`, which could not reach its test computer. This is upstream code, unchanged by the fork; syncing is the first thing to try.
 
-*Victorious Framework*
+_Victorious Framework_
